@@ -157,7 +157,16 @@ test('standalone single-file HTML, Light/Dark toggle, and 8 base64 inline images
     assert.ok(!doc.includes('assets/inline/'), `${name} must embed inline images as base64 data URIs, not assets/inline/ paths`);
     assert.ok(doc.includes('id="btn-theme"'), `${name} must include #btn-theme Light/Dark toggle`);
     assert.ok(doc.includes('data-theme="light"'), `${name} must include data-theme="light" CSS rules`);
+    assert.ok(doc.includes('--text-primary: #e01a1a'), `${name} must use #e01a1a for default-mode --text-primary`);
+    assert.ok(doc.includes('--text-primary: #111111'), `${name} must preserve #111111 light-mode --text-primary`);
+    assert.ok(doc.includes('ui-monospace'), `${name} must lead monospace stack with ui-monospace`);
+    assert.ok(doc.includes('font-weight: 500'), `${name} must set normal font-weight: 500`);
+    assert.ok(doc.includes('font-weight: 800'), `${name} must set bold terminal font-weight: 800`);
+    assert.ok(!doc.includes('-webkit-font-smoothing: antialiased'), `${name} must not apply -webkit-font-smoothing: antialiased`);
+    assert.ok(!doc.includes('inline-media-caption'), `${name} must not render visible inline-media-caption subtitles`);
+    assert.ok(!doc.includes('lightbox-caption'), `${name} must not render lightbox-caption subtitles`);
   }
+  assert.ok(INDEX_HTML.includes('max-width: min(386px, 100%);'), 'index.html must cap .inline-media-btn to min(386px, 100%) to prevent border overhang');
 
   let totalInline = 0;
   for (const e of ARCHIVE.entries) {
