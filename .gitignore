@@ -1,0 +1,9 @@
+backup_v1/
+tmp/
+scripts/_cache/
+scripts/_staging/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.pyo
+node_modules/
