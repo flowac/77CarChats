@@ -1,0 +1,93 @@
+77CarArchives — Canonical Car Roster & Universe Rules
+=====================================================
+Setting: Night City, 2077 (77Car/Chat — /car/-streetracers)
+Inspiration: Need for Speed: Most Wanted (2005), Need for Speed: Carbon (2006),
+             Fast & Furious: Tokyo Drift, Initial D, and 77ChatArchives.
+
+UNIVERSE RULES
+--------------
+1. Universal Touge & Street-Race Dispute Resolution
+   Everyone in Night City — Arasaka, Militech, Counter-Intel, Tyger Claws,
+   fixers, and street crews — settles ALL disputes, contracts, turf wars, and
+   bounties via illegal touge (canyon/mountain pass) and street races.
+   There are no gunfights or shootouts: stakes are pink slips, contracts,
+   bounties, and Night City Blacklist rank. Sabotage takes the form of ECU
+   quickhacks, guardrails, spike strips, and telematics jams.
+
+2. ECU / NC-DOT Telematics (1996+) vs. Pre-ECU Mechanical Era Rule
+   - Cars from ~1996 onward (OBD-II / EFI / electronic PCM — including 2005–2006
+     icons like the Cobalt SS, Aston Martin DB9, Viper SRT-10 ACR, GTO, and
+     Cayman S) carry mandatory 2077 NC-DOT wireless telematics relays bridged
+     to their CAN-bus/PCM, making them vulnerable to remote netrunner quickhacks
+     (limp mode, throttle cut, boost dump, ignition kill).
+   - 100-year-old mechanical pushrod / carbureted muscle cars ('70 'Cuda,
+     '70 Challenger, '68 Mustang GT — over a century old in 2077) have ZERO
+     electronics and no ECU, making them immune to ECU quickhacks.
+
+3. Driving Sandevistan
+   David Martinez still has a military Sandevistan, used mainly for driving
+   (sub-millisecond shifts, rev-matching, apex braking, traffic weaving).
+   It is a massive driving edge, NOT immunity against ECU quickhacks.
+
+4. Crew Scope
+   Only the listed crew exists in this universe. Falco drives a 2005 Pontiac
+   GTO off-screen (referenced via chat/radio relays; never posts explicitly).
+
+CAST-TO-CAR ROSTER
+------------------
+- Lucy (<Lun4cy>):
+    1970 Plymouth Hemi 'Cuda (Barracuda)
+    [User-specified; nearest NFS Carbon 2006: '71 Plymouth Hemi 'Cuda.
+     100-year-old mechanical pushrods / carbureted — zero electronics.]
+
+- Rebecca (off-board crew rival):
+    1968 Ford Mustang GT
+    [User-specified; nearest NFS: '67 Shelby GT500 (Carbon) / '05 Mustang GT (MW05).
+     Straight-piped, pre-ECU mechanical — zero electronics.]
+
+- Kiwi (<Blue_Milk>):
+    1970 Dodge Challenger R/T
+    [User-specified; nearest NFS Carbon 2006: '71 Dodge Challenger R/T.
+     Pure mechanical pushrods/four-barrel carb — zero electronics, unhackable.]
+
+- David Martinez (off-board focus of chat, Blacklist climber):
+    Progression:
+      1. 2005 Chevrolet Cobalt SS  [NFS MW 2005 starter]
+      2. Aston Martin DB9          [NFS MW 2005 Blacklist #2 Bull / Carbon 2006 Tier 2 Exotic]
+      3. Dodge Viper SRT-10 ACR    [Track-spec ACR upgrading NFS MW 2005 JV #4 / Carbon 2006 Tier 3 Viper]
+    [All three are OBD-II / ECU-equipped; uses Sandevistan mainly for driving.]
+
+- Falco (off-board wheelman/relay, never posts explicitly):
+    2005 Pontiac GTO               [NFS MW 2005 / Carbon 2006]
+
+- Adam Smasher (off-board, Blacklist #1):
+    armored 6x6 Marauder (with illegal rocket thrusters)
+    [User-specified Paramount Group Marauder converted to an armored 6x6
+     juggernaut bolted with illegal rocket thrusters. Razor-style Blacklist #1
+     boss who doesn't fight fair: ignores clean racing lines and fires thruster
+     bursts on corner entry to ram and push rivals straight off the road.]
+
+- T-Bug (<T-Bug>):
+    Porsche Cayman S               [NFS MW 2005 Blacklist #10 Baron / Carbon 2006]
+
+- V0rtex (<V0rtex>):
+    Mazda RX-7 (FD)                [NFS MW 2005 / Carbon 2006]
+
+- 8ug8ear (<8ug8ear>):
+    Subaru Impreza WRX STi         [NFS MW 2005 / Carbon 2006]
+
+- R3n0 (<R3n0>):
+    Audi A4 3.2 FSI quattro        [NFS MW 2005; corpo lease under Arasaka Fleet Telematics]
+
+- b@d (<b@d>):
+    Nissan 350Z (Z33)              [NFS Carbon 2006]
+
+- Pr0t0killx03 (<Pr0t0killx03>):
+    Mitsubishi Lancer Evolution IX MR  [NFS Carbon 2006; MW05 Evo VIII lineage]
+
+- Faraday (off-board fixer):
+    Mercedes-Benz SL 65 AMG        [NFS Carbon 2006]
+
+NON-ROSTER / ARCHIVAL ENTRIES
+-----------------------------
+- <Lilith>: Halloween rogue Blackwall ECU daemon (no car; NPC event).
